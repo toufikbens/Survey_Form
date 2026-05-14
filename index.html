@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Experience Survey</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Developer Survey</span>
+      <h1>Personal Experience Survey</h1>
+      <p>Help us understand your background, skills, and programming experience.</p>
+    </section>
+
+    <section class="progress-container">
+      <div class="progress-top">
+        <span>Completion</span>
+        <span class="progress-text">0% Complete</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <form id="survey-form">
+        <div class="grid">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" class="form-control" placeholder="Enter your full name" />
+            <div class="error-message" id="name-error">Please enter your name</div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="Enter your email" />
+            <div class="error-message" id="email-error">Please enter a valid email address</div>
+          </div>
+
+          <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" class="form-control" placeholder="18 - 60" min="18" max="60" />
+            <div class="error-message" id="age-error">Please enter an age between 18 and 60</div>
+          </div>
+
+          <div class="form-group">
+            <label for="degree">College Degree</label>
+            <select id="degree" class="form-control">
+              <option value="" disabled selected>Select your degree</option>
+              <option value="bachelor">Bachelor's Degree</option>
+              <option value="master">Master's Degree</option>
+              <option value="phd">PhD</option>
+              <option value="associate">Associate Degree</option>
+              <option value="none">No College Degree</option>
+            </select>
+            <div class="error-message" id="degree-error">Please select your education level</div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="section-title">Select your Gender</div>
+          <div class="radio-group">
+            <div class="option"><input type="radio" id="male" name="gender" value="male"><label for="male">Male</label></div>
+            <div class="option"><input type="radio" id="female" name="gender" value="female"><label for="female">Female</label></div>
+            <div class="option"><input type="radio" id="prefer-not" name="gender" value="prefer-not"><label for="prefer-not">Prefer not to say</label></div>
+          </div>
+          <div class="error-message" id="gender-error">Please select your gender</div>
+        </div>
+
+        <div class="form-group">
+          <div class="section-title">Programming Languages You Master</div>
+          <div class="checkbox-group">
+            <div class="option"><input type="checkbox" id="html" name="languages" value="html"><label for="html">HTML</label></div>
+            <div class="option"><input type="checkbox" id="css" name="languages" value="css"><label for="css">CSS</label></div>
+            <div class="option"><input type="checkbox" id="javascript" name="languages" value="javascript"><label for="javascript">JavaScript</label></div>
+            <div class="option"><input type="checkbox" id="python" name="languages" value="python"><label for="python">Python</label></div>
+            <div class="option"><input type="checkbox" id="java" name="languages" value="java"><label for="java">Java</label></div>
+            <div class="option"><input type="checkbox" id="php" name="languages" value="php"><label for="php">PHP</label></div>
+            <div class="option"><input type="checkbox" id="csharp" name="languages" value="csharp"><label for="csharp">C#</label></div>
+            <div class="option"><input type="checkbox" id="cplusplus" name="languages" value="cplusplus"><label for="cplusplus">C++</label></div>
+          </div>
+          <div class="error-message" id="languages-error">Please select at least one language</div>
+        </div>
+
+        <div class="form-group">
+          <label for="other-languages">Other Languages</label>
+          <textarea id="other-languages" class="form-control" placeholder="List any other languages you know..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Survey</button>
+      </form>
+
+      <div class="success-message" id="success-message">
+        <div class="success-icon">✓</div>
+        <h3>Survey Submitted Successfully</h3>
+        <p>Thank you for your participation.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      © 2026 Personal Experience Survey
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
